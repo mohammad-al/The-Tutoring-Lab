@@ -1,0 +1,36 @@
+This is a personal record for my progression and thoughts on my project. There is no structure that I intend to
+follow. Rather, this will be a free-flowing document where I will speak about the project candidly with no hesitation.
+As such, there will probably be moments where it sounds like I am rambling (which I probably
+am). However, I want this to be a true and honest account of my journey on this project, and so you will have to
+excuse my ramblings.
+
+15/12/2026
+This project is a tutoring platform where students can find tutors and hire them based on their needs. There will
+be 3 different types of accounts. They are, student, tutor, or admin. There will only be one admin account, belonging
+to myself obviously. I will personally review any requests for individuals wanting to become tutors to ensure there
+is a standard of quality control. Tutors and students will be able to share messages regarding advice, homework
+documents, exam marks, etc. This is the rough outline for the project so far, however, it will obviously change
+over time.
+
+I also do not intend to use AI at all during this project. I know that this is slower, but it will also give me
+a great opportunity to learn independently at my own pace. There are no deadlines, and so I can take as long as I
+want. I would also like to avoid AI such that I can enjoy the process of programming and building. While machines
+can manufacture wooden furniture much faster than a human can, there is a certain joy and pleasure in seeing a skilled
+craftsmen hand carve patterns and work tirelessly towards completely their project. I feel as though I am in an
+analogous situation.
+
+15/12/2026
+I have now created a schema diagram for how I want to structure the database. I still haven't decided on whether I
+want to use PostgreSQL or MySQL, however I am leaning towards MySQL as PostgreSQL seems like overkill. I will be
+using Clerk for auth, so there is no need to store hashed passwords for the users. Students will be able to have
+multiple tutors (for different subjects), and tutors can also have multiple students.
+
+I am also trying to think of a way to keep the platform safe. I don't want the tutor to feel like they can send
+whatever they want to a student as some obvious concerns can arise. The admin could be able to monitor messages
+and conversations, however, if the platform were to get very large, this could be tedious and would not scale well.
+I am thinking that perhaps parents can have login details, but again, in a nefarious scenario, messages could be
+deleted. Then this raises the point, maybe have it so messages can never be deleted? But would this have issues
+in terms of storage and speed? The database could be filled with messages that are no longer needed and this could
+slow things down. Maybe I could have weekly updates sent to a parents email address that contains all the conversation
+history of the past week. This seems like a sensible approach, however I will need to assess all the options.
+
