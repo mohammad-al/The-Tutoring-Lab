@@ -34,3 +34,8 @@ in terms of storage and speed? The database could be filled with messages that a
 slow things down. Maybe I could have weekly updates sent to a parents email address that contains all the conversation
 history of the past week. This seems like a sensible approach, however I will need to assess all the options.
 
+17/12/2026
+Ok. So, I have created Dockerfile for the backend, but I may also write a simple docker-compose.yml file to setup
+the containers and ports quickly. Also, I will consider the safety of the platform towards the end of the project.
+As Donald Knuth once said, "Premature optimization is the root of all evil". For now, users won't be able to delete
+messages. I also forgot to add the schema diagram, however, I will do that now.
